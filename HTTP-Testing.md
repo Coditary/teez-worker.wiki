@@ -22,7 +22,7 @@ Typical response table:
 
 ## POST / other methods
 
-Check `coditary_lua_net` bindings in your build — common patterns:
+Check `coditary_lua_net` bindings in your build: common patterns:
 
 ```lua
 local resp = http.post(url, { body = json.encode(payload) })

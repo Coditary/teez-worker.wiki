@@ -14,7 +14,7 @@ ctest --test-dir build --output-on-failure
 
 ## Embedded in teez-cli
 
-When `teez-worker` is a sibling at configure time, `teez-cli` links `teez_worker_lib` — worker runtime is compiled into `teez`.
+When `teez-worker` is a sibling at configure time, `teez-cli` links `teez_worker_lib`: worker runtime is compiled into `teez`.
 
 ## Runtime files
 
@@ -25,7 +25,7 @@ Lua runtime sources live in `runtime/`:
 | `teez-worker.lua` | DSL: `test.describe`, hooks, registration |
 | `expect.lua` | Jest-style matchers |
 
-Embedded into C++ at build time (`EmbedRuntime.cmake`) — no separate runtime install needed.
+Embedded into C++ at build time (`EmbedRuntime.cmake`): no separate runtime install needed.
 
 ## Run worker tests via teez
 

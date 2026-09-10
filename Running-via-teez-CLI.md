@@ -1,6 +1,6 @@
 # Running via teez CLI
 
-Most users never invoke `teez-worker` directly — `teez run` discovers and executes worker tests.
+Most users never invoke `teez-worker` directly: `teez run` discovers and executes worker tests.
 
 ## Discovery
 
@@ -21,7 +21,7 @@ teez run tests/ --update-snapshots
 
 ## Embedded worker
 
-Release `teez` binaries embed the worker library. `teez run` executes tests **in-process** — faster startup, no separate binary install.
+Release `teez` binaries embed the worker library. `teez run` executes tests **in-process**: faster startup, no separate binary install.
 
 Equivalent hidden command:
 
@@ -32,7 +32,7 @@ teez worker --list tests/
 
 ## Output
 
-Same modes as any teez run — see [CLI Output Modes](https://github.com/Coditary/teez-cli/wiki/Output-Modes):
+Same modes as any teez run: see [CLI Output Modes](https://github.com/Coditary/teez-cli/wiki/Output-Modes):
 
 ```bash
 teez run tests/ --simple

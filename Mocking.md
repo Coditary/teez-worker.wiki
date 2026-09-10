@@ -1,6 +1,6 @@
 # Mocking
 
-Worker provides mock helpers for HTTP, filesystem, and binary execution — useful for isolated tests without real I/O.
+Worker provides mock helpers for HTTP, filesystem, and binary execution: useful for isolated tests without real I/O.
 
 ## HTTP mock
 

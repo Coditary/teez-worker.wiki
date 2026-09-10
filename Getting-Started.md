@@ -62,7 +62,7 @@ teez run . -t unit
 
 ## Next steps
 
-- [[Test Structure]] — suites, hooks, skip/todo
-- [[Assertions]] — full `t.assert_*` list
-- [[System and Shell]] — run commands
-- [[HTTP Testing]] — API tests
+- [[Test Structure]]: suites, hooks, skip/todo
+- [[Assertions]]: full `t.assert_*` list
+- [[System and Shell]]: run commands
+- [[HTTP Testing]]: API tests

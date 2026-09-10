@@ -1,6 +1,6 @@
 # Assertions
 
-Every `test.it` callback receives **`t`** — an assertions table.
+Every `test.it` callback receives **`t`**: an assertions table.
 
 ## Equality
 
@@ -85,7 +85,7 @@ end, { timeout_ms = 5000, interval_ms = 100 })
 
 ## expect() alternative
 
-Vitest/Jest-style matchers via global `expect()` — see [[Expect Matchers]].
+Vitest/Jest-style matchers via global `expect()`: see [[Expect Matchers]].
 
 ## Failure messages
 

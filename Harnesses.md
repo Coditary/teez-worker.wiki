@@ -1,6 +1,6 @@
 # Harnesses
 
-Harnesses prepare and tear down the environment around worker tests — Docker stacks, long-running processes, benchmarks.
+Harnesses prepare and tear down the environment around worker tests: Docker stacks, long-running processes, benchmarks.
 
 ## Configuration
 
@@ -26,7 +26,7 @@ Listed in order; see [teez-core Harnesses](https://github.com/Coditary/teez-core
 
 1. Enable harness in `teez.config.lua`
 2. Reference harness features in test file (per harness Lua API)
-3. Run `teez run .` — harness setup runs before tests, teardown after
+3. Run `teez run .`: harness setup runs before tests, teardown after
 
 ## vs plain `beforeAll`
 
@@ -38,4 +38,4 @@ Listed in order; see [teez-core Harnesses](https://github.com/Coditary/teez-core
 
 ## Custom harnesses
 
-Add `kind: "harness"` manifest + Lua under `plugins/` — same as custom runners. See teez-core wiki.
+Add `kind: "harness"` manifest + Lua under `plugins/`: same as custom runners. See teez-core wiki.

@@ -32,7 +32,7 @@ Check ids with `teez list . --flat`. Verify `types` globs in config match file p
 
 ## Need CLI flags / install help?
 
-See [teez CLI Wiki](https://github.com/Coditary/teez-cli/wiki) — this wiki covers test authoring only.
+See [teez CLI Wiki](https://github.com/Coditary/teez-cli/wiki). This wiki covers test authoring only.
 
 ## Need plugin internals?
 

@@ -2,7 +2,7 @@
 
 **teez-worker** runs `*.teez.lua` integration and system tests. Tests are written in a Lua DSL with shell helpers, HTTP assertions, mocks, and snapshots.
 
-This wiki is for **test authors**. You do not need to know how teez-core discovers plugins — only how to write and run worker tests. For CLI flags and CI setup see the [teez CLI Wiki](https://github.com/Coditary/teez-cli/wiki).
+This wiki is for **test authors**. You do not need to know how teez-core discovers plugins. You only need to know how to write and run worker tests. For CLI flags and CI setup see the [teez CLI Wiki](https://github.com/Coditary/teez-cli/wiki).
 
 ## Quick links
 
@@ -40,16 +40,16 @@ teez worker tests/
 
 ## Chapters
 
-- **[[Getting Started]]** — file naming, first test
-- **[[Test Structure]]** — `describe`, `it`, hooks, `only`/`skip`/`todo`
-- **[[Assertions]]** — `t.assert_eq`, `assert_exit_code`, …
-- **[[Expect Matchers]]** — `expect(x).toBe()`, `toMatchObject()`, …
-- **[[System and Shell]]** — `sys.exec`, `sys.run`
-- **[[HTTP Testing]]** — `http.get`, status/body assertions
-- **[[Mocking]]** — `mock.http`, `mock.file`, `mock.binary`
-- **[[Snapshots]]** — `assert_snapshot`, `--update-snapshots`
-- **[[Filters and Types]]** — `types` in config, CLI `-t`
-- **[[Running via teez CLI]]** — discovery, embedded worker
-- **[[Harnesses]]** — docker, process, hyperfine (overview)
-- **[[Building and Testing]]** — CMake, local dev
-- **[[FAQ and Troubleshooting]]** — common mistakes
+- **[[Getting Started]]**: file naming, first test
+- **[[Test Structure]]**: `describe`, `it`, hooks, `only`/`skip`/`todo`
+- **[[Assertions]]**: `t.assert_eq`, `assert_exit_code`, …
+- **[[Expect Matchers]]**: `expect(x).toBe()`, `toMatchObject()`, …
+- **[[System and Shell]]**: `sys.exec`, `sys.run`
+- **[[HTTP Testing]]**: `http.get`, status/body assertions
+- **[[Mocking]]**: `mock.http`, `mock.file`, `mock.binary`
+- **[[Snapshots]]**: `assert_snapshot`, `--update-snapshots`
+- **[[Filters and Types]]**: `types` in config, CLI `-t`
+- **[[Running via teez CLI]]**: discovery, embedded worker
+- **[[Harnesses]]**: docker, process, hyperfine (overview)
+- **[[Building and Testing]]**: CMake, local dev
+- **[[FAQ and Troubleshooting]]**: common mistakes

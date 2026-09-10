@@ -25,7 +25,7 @@ Sets `TEEZ_UPDATE_SNAPSHOTS=1` for the worker runtime.
 
 ## Review workflow
 
-1. Run tests — snapshot mismatch fails
+1. Run tests: snapshot mismatch fails
 2. Review diff
 3. Update with `--update-snapshots` if correct
 4. Commit `__snapshots__/` to version control

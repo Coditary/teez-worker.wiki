@@ -72,4 +72,4 @@ Each `.teez.lua` file is loaded independently. State does not leak between files
 
 ## Defer / cleanup
 
-The runtime supports deferred cleanup (LIFO) for resource teardown — errors in cleanup are reported but do not mask test results.
+The runtime supports deferred cleanup (LIFO) for resource teardown: errors in cleanup are reported but do not mask test results.

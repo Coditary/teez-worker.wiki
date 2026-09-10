@@ -46,4 +46,4 @@ end)
 
 ## Safety
 
-Worker tests can execute arbitrary shell commands — run only trusted test code in CI.
+Worker tests can execute arbitrary shell commands: run only trusted test code in CI.

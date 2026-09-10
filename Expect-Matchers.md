@@ -1,6 +1,6 @@
 # expect() Matchers
 
-The worker runtime loads `expect.lua` — a Vitest/Jest-compatible matcher API.
+The worker runtime loads `expect.lua`: a Vitest/Jest-compatible matcher API.
 
 ## Basic usage
 
